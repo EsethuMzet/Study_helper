@@ -1,0 +1,6 @@
+Question,Answer
+What is a Brute Force approach in algorithmic problem solving?,A straightforward approach directly based on the problem statement.
+What are two advantages of using a brute force approach despite its lack of sophistication?,"It is often the quickest and easiest to implement, and it is frequently good enough for occasional use or small problem sizes."
+What are some examples of brute force algorithms mentioned in the notes?,"Exponentiation ($a^n$), linear search, bubble sort, and insertion sort."
+What is the goal of the Brute Force String Matching problem described in the notes?,"Given a text T and a pattern string P, find the index of the first occurrence of P in T, or return -1 if not found."
+What is the efficiency class of bubble sort and insertion sort for n input items?,Θ(n^2)
