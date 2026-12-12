@@ -40,3 +40,11 @@ with open("flashcards.csv", "w", newline="", encoding="utf-8") as f:
         writer.writerow([card["question"], card["answer"]])
 
 print("Saved", len(cards), "flashcards to flashcards.csv")
+
+with open("quiz.md", "w", encoding="utf-8") as f:
+    f.write("# Study Quiz\n\n")
+    for i, card in enumerate(cards, 1):
+        f.write(f"**Q{i}. {card['question']}**\n\n")
+        f.write(f"> {card['answer']}\n\n")
+
+print("Saved quiz to quiz.md")
