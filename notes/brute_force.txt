@@ -1,0 +1,21 @@
+Brute Force – A straightforward approach directly based on the 
+problem statement 
+Implies lack of sophistication and thought
+Exhaustive search is a special case
+However,
+Often the quickest and easiest to implement
+Sometimes the best solution too!
+More importantly, often it's good enough for occasional use or small 
+problem sizes
+Example: 
+exponentiation an = a * a * a * … * a (n times) and linear search
+Bubble sort and insertion sort: Θ(n2) for n input items
+2
+String Matching
+Write a brute force solution to this problem:
+Given a text, T, and a pattern string, P, find the index of 
+the first occurrence in the text of P
+If not found, return -1
+What’s the worst-case efficiency class?
+Is the worst case likely?
+Think of a text and string where worst case occurs
